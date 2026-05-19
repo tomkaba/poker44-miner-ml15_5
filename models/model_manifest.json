@@ -6,7 +6,7 @@
     "framework": "pytorch-torchscript",
     "license": "MIT",
     "repo_url": "https://github.com/tomkaba/poker44-miner-ml15_5",
-    "repo_commit": "613e7fc8402e9b4ed6883d54eec710a2e8b6b874",
+    "repo_commit": "e1d0b1337f60beab915dcb86548aff8b98be333c",
     "inference_mode": "local",
     "training_data_statement": "Trained with benchmark groundtruth",
     "data_attestation": "This miner does not train on validator-private human data.",
@@ -23,6 +23,6 @@
         "poker44/utils/model_manifest.py",
         "poker44/validator/synapse.py"
     ],
-    "implementation_sha256": "753268e6f47f0524a2ef770892f3bda47556d3c335a07fec5afce3da03aaeec9",
+    "implementation_sha256": "7976a608b13797167a795303ec571c891fd4b8709bb77fa9d6b0e090368f75d8",
     "notes": "Gen15-5 neural network scorer (artifact gen15_5_8__30__bon_092_hardened)."
 }
